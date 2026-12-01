@@ -1,6 +1,3 @@
-import time
-start_time = time.time()
-
 file = "./AoC/2026/D1/input.txt"
 
 with open(file) as file:
@@ -21,5 +18,3 @@ print(noDuplicates[-1] * noDuplicates[-2] * noDuplicates[-3])
 print("\nThree least common:")
 print(noDuplicates[:3])
 print(noDuplicates[0] * noDuplicates[1] * noDuplicates[2])
-
-print("--- %s seconds ---" % (time.time() - start_time))
