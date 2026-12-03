@@ -37,7 +37,7 @@ print(count)
 
 ### Part 2
 
-The elves now need us to count rotated squares too. This time, we will check every tree against every tree to the right and below it. We can then create a square from this edge by rotating it 90°, if trees are on each corner of the square, we add it to the count.
+The elves now need us to count rotated squares too. This time, we will check every tree against every other tree below. We can then create a square from this edge by rotating it 90°, if trees are on each corner of the square, we add it to the count.
 
 For two trees $A$ and $B$ with coordinates $(x, y)$ $(x+dx, y+dy)$, we can construct $C$ and $D$ the two other cornes as follows:
 
