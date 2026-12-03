@@ -1,6 +1,6 @@
 from itertools import combinations
 grid = [[int(char == '#') for char in row] for row in
-                    open("./AoC/2026/D3/grid.txt").read().strip().splitlines()]
+                    open("./AoC/2026/D3/input.txt").read().strip().splitlines()]
 
 trees = {
     (x, y)
