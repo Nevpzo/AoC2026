@@ -142,7 +142,7 @@ for (x1, y1), (x2, y2) in combinations(trees, 2):
                                (x3, y3), (x4, y4))))
 ```
 
-First, we replace tuples `(x1, y1)`, `(x2, y2)` with $a = (x_1,y_1)$ and $b = (x_2,y_2)$. We also put `dx` and `dy` in a single tuple `d`. This way `px` and `py` are replace with `-d[1]` and `d[0]`.  Similarly `x3`, `y3` `x4` and `y4` and replaced with tuples `p` and `q`.
+First, we replace tuples `(x1, y1)`, `(x2, y2)` with $a = (x_1,y_1)$ and $b = (x_2,y_2)$. We also put `dx` and `dy` in a single tuple `d`. This way `px` and `py` are replace with `-d[1]` and `d[0]`.  Similarly `x3`, `y3`, `x4` and `y4` and replaced with tuples `p` and `q`.
 
 ```py
 
@@ -166,7 +166,7 @@ squares = {frozenset((a, b, p, q))
     and (q := (b[0] - d[1], b[1] + d[0])) in trees}
 ```
 
-Finally, we can gain a line by importing `itertools.combinations` using `__import__('itertools).combinations` directly in our loop. The whole structure is then put directly in the `len()` operator and printed.
+Finally, we can gain a line by importing `itertools.combinations` using `__import__('itertools').combinations` directly in our loop. The whole structure is then put directly in the `len()` operator and printed.
 
 ```py
 print("p2:", len({
