@@ -39,12 +39,12 @@ print(count)
 
 The elves now need us to count rotated squares too. This time, we will check every tree against every other tree below. We can then create a square from this edge by rotating it 90°, if trees are on each corner of the square, we add it to the count.
 
-For two trees $A$ and $B$ with coordinates $(x,\,y)$ $(x+dx,\,y+dy)$, we can construct $C$ and $D$ the two other cornes as follows:
+For two trees $A$ and $B$ with coordinates $(x,y)$ $(x+dx,y+dy)$, we can construct $C$ and $D$ the two other cornes as follows:
 
 $$
 \begin{aligned}
-C & = A + (-dy,\,dx) = (x-dy,\,y+dx) \\
-D & = B + (-dy,\,dx) = (x+dx-dy,\,y+dy+dx)    
+C & = A + (-dy,dx) = (x-dy,y+dx) \\
+D & = B + (-dy,dx) = (x+dx-dy,y+dy+dx)    
 \end{aligned}
 $$
 
@@ -142,7 +142,7 @@ for (x1, y1), (x2, y2) in combinations(trees, 2):
                                (x3, y3), (x4, y4))))
 ```
 
-First, we replace tuples `(x1, y1)`, `(x2, y2)` with $a = (x_1,\,y_1)$ and $b = (x_2,\,y_2)$. We also put `dx` and `dy` in a single tuple `d`. This way `px` and `py` are replace with `-d[1]` and `d[0]`.  Similarly `x3`, `y3` `x4` and `y4` and replaced with tuples `p` and `q`.
+First, we replace tuples `(x1, y1)`, `(x2, y2)` with $a = (x_1,y_1)$ and $b = (x_2,y_2)$. We also put `dx` and `dy` in a single tuple `d`. This way `px` and `py` are replace with `-d[1]` and `d[0]`.  Similarly `x3`, `y3` `x4` and `y4` and replaced with tuples `p` and `q`.
 
 ```py
 
