@@ -1,6 +1,6 @@
 # AoC2026 - Day 3 golfing
 
-Day 3's problem is finding all aligned (part 1) and rotated (part 2) tree squares in a grid.
+Day 3's problem is about finding all aligned (part 1) and rotated (part 2) tree squares in a grid. [[More details]](https://adventofcode.com/2026/day/3)
 
 ### Part 1
 
