@@ -39,7 +39,7 @@ print(count)
 
 The elves now need us to count rotated squares too. This time, we will check every tree against every other tree below. We can then create a square from this edge by rotating it 90°, if trees are on each corner of the square, we add it to the count.
 
-For two trees $A$ and $B$ with coordinates $(x,y)$ $(x+dx,y+dy)$, we can construct $C$ and $D$ the two other cornes as follows:
+For two trees $A$ and $B$ with coordinates $(x,y)$ $(x+dx,y+dy)$, we can construct $C$ and $D$ the two other corners as follows:
 
 $$
 \begin{aligned}
@@ -48,7 +48,7 @@ D & = B + (-dy,dx) = (x+dx-dy,y+dy+dx)
 \end{aligned}
 $$
 
-In Python, we start by build a set containing all tree positions `trees`. Using a set allows us to quickly check wheter a coordinate is a tree or not latter on with `(x, y) in trees`.
+In Python, we start by build a set containing all tree positions `trees`. Using a set allows us to quickly check whether a coordinate is a tree or not latter on with `(x, y) in trees`.
 
 We then try every possible pair of trees as a potential edge of a square using `itertools.combinations`. This approach avoids checking duplicates like `(A, B)` and `(B, A)`. Once we have a pair, we compute the coordinates of the two other corners and check whether they contain trees. If they do, we add the square to the `squares` set, storing its four corners in a `frozenset`. This way, the order of the corners doesn't matter, and duplicates are automatically ignored by the `squares` set.
 
