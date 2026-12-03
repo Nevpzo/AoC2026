@@ -1,4 +1,3 @@
-with open("./AoC/2026/D1/short-input.txt") as f: a = [*map(int, f)]
-s = sorted(c := {x: a.count(x) for x in set(a)}, key=lambda x: (c[x], x))
-print(*[(z := s[::-1] if i else s)[:3] for i in (0, 1)], sep="\n")
-print(*[__import__('functools').reduce(int.__mul__, z[:3]) for z in (s[::-1], s)], sep="\n")
+with open("./AoC/2026/D1/input.txt") as f: o = [*map(int, f)]
+c, d = zip(*sorted((o.count(n), n) for n in set(o)))
+for z in (d[-3:][::-1], d[:3]): print(list(z), z[0] * z[1] * z[2])
