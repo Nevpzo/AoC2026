@@ -1,6 +1,7 @@
 # AoC2026
-My solutions to [Advent of Code 2026](https://adventofcode.com/2026/), written in Python. Folders marked with and asterisk also contain a (full or partial) code golf solution.
+My solutions to [Advent of Code 2026](https://adventofcode.com/2026/), written in Python. Folders marked with and asterisk also contain a full or partial code golf solution.
 
+Some golfed solution also include a detailed walkthrough `golfing.md` of how I went from a solution to its golfed version.
 
 ## 📅 Progress
 
