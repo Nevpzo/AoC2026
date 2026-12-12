@@ -14,5 +14,5 @@ def run_instructions(instructions, acc=2026):
 
 counter = 0
 
-result = run_instructions(instructions, 2)
+result = run_instructions(instructions, 2026)
 print(result)
