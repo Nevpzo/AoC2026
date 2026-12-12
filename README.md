@@ -8,4 +8,4 @@ Some golfed solution also include a detailed walkthrough `golfing.md` of how I w
 |   |   | | | | | |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | [01*](https://github.com/Nevpzo/AoC2026/tree/main/D01)<br>⭐⭐| [02*](https://github.com/Nevpzo/AoC2026/tree/main/D02)<br>⭐⭐ | [03*](https://github.com/Nevpzo/AoC2026/tree/main/D03)<br>⭐⭐| [04*](https://github.com/Nevpzo/AoC2026/tree/main/D04)<br>⭐⭐ | [05*](https://github.com/Nevpzo/AoC2026/tree/main/D05)<br>⭐⭐| [06](https://github.com/Nevpzo/AoC2026/tree/main/D06)<br>⭐⭐ | [07](https://github.com/Nevpzo/AoC2026/tree/main/D07)<br>⭐⭐|
-| [08*](https://github.com/Nevpzo/AoC2026/tree/main/D08)<br>⭐⭐| [09](https://github.com/Nevpzo/AoC2026/tree/main/D09)<br>⭐⚪ | [10](https://github.com/Nevpzo/AoC2026/tree/main/D10)<br>⭐⚪| 11<br>⭐⚪ | 12<br>🔒🔒|  | |
+| [08*](https://github.com/Nevpzo/AoC2026/tree/main/D08)<br>⭐⭐| [09](https://github.com/Nevpzo/AoC2026/tree/main/D09)<br>⭐⚪ | [10](https://github.com/Nevpzo/AoC2026/tree/main/D10)<br>⭐⚪| 11<br>⭐⚪ | 12<br>⚪⚪|  | |
