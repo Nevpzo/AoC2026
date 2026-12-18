@@ -43,8 +43,8 @@ For two trees $A$ and $B$ with coordinates $(x,y)$ $(x+dx,y+dy)$, we can constru
 
 $$
 \begin{aligned}
-C & = A + (-dy,\,dx) = (x-dy,y+dx) \\
-D & = B + (-dy,\,dx) = (x+dx-dy,y+dy+dx)    
+C & = A + (-dy, dx) = (x-dy,y+dx) \\
+D & = B + (-dy, dx) = (x+dx-dy,y+dy+dx)    
 \end{aligned}
 $$
 
